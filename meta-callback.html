@@ -1,0 +1,6 @@
+<!doctype html><html><head><meta charset="utf-8"><title>CMA Marketing · connecting…</title></head>
+<body style="font-family:-apple-system,sans-serif;padding:40px">Connecting to CMA Marketing…
+<script>var h=new URLSearchParams(location.hash.slice(1));var t=h.get('access_token');
+if(t){location.replace('http://localhost:8765/connect?access_token='+encodeURIComponent(t));}
+else{document.body.innerText='Login did not return a token. '+(new URLSearchParams(location.search).get('error_description')||'');}</script>
+</body></html>
