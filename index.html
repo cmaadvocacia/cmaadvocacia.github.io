@@ -160,6 +160,11 @@ section{padding:72px 0}
 .areas .row .go{display:inline-flex;align-items:center;gap:10px;font-size:.9rem;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:var(--wa);white-space:nowrap}
 .areas .row .go svg{width:20px;height:20px;fill:var(--wa)}
 .bg-outras{background:var(--cream)}
+.aux .lista.duas{grid-template-columns:1fr 1fr}
+.aux .duas .item{display:flex;flex-direction:column;align-items:flex-start;padding:34px 30px}
+.aux .duas .item span{letter-spacing:.14em}
+.aux .duas .quem{margin:14px 0 26px;color:var(--ink);font-weight:700}
+.aux .duas .btn{margin-top:auto}
 .oficial{background:var(--cream)}
 .oficial .contatos{background:var(--line);border-color:var(--line);margin-top:0}
 .oficial .contato{background:#fff}
@@ -207,7 +212,7 @@ footer a{color:var(--graf)}
 .flutua{position:fixed;right:22px;bottom:22px;z-index:50;width:64px;height:64px;border-radius:50%;background:var(--wa);display:flex;align-items:center;justify-content:center;box-shadow:0 14px 34px -8px rgba(30,190,93,.6);animation:pulsa 2.4s infinite}
 .flutua svg{width:34px;height:34px;fill:#fff}
 @media(max-width:900px){
-  .head,.gbox,.time,.numeros,.aux .lista,footer .wrap{grid-template-columns:1fr}
+  .head,.gbox,.time,.numeros,.aux .lista,.aux .lista.duas,footer .wrap{grid-template-columns:1fr}
   .pessoa:nth-child(2){transform:none}
   .num:nth-child(odd){border-right:0;padding-right:0}
   .num:nth-child(even){padding-left:0}
@@ -250,8 +255,8 @@ footer a{color:var(--graf)}
 </section>
 
 <div class="faixa"><div class="track">
-  <i>◆</i>AUXÍLIO-ACIDENTE<i>◆</i>BPC/LOAS<i>◆</i>APOSENTADORIA<i>◆</i>SALÁRIO-MATERNIDADE<i>◆</i>AUXÍLIO-DOENÇA<i>◆</i>PENSÃO POR MORTE<i>◆</i>APOSENTADORIA RURAL<i>◆</i>REVISÃO E PLANEJAMENTO<i>◆</i>RECURSOS E AÇÕES CONTRA O INSS<i>◆</i>DIREITO DA SAÚDE
-  <i>◆</i>AUXÍLIO-ACIDENTE<i>◆</i>BPC/LOAS<i>◆</i>APOSENTADORIA<i>◆</i>SALÁRIO-MATERNIDADE<i>◆</i>AUXÍLIO-DOENÇA<i>◆</i>PENSÃO POR MORTE<i>◆</i>APOSENTADORIA RURAL<i>◆</i>REVISÃO E PLANEJAMENTO<i>◆</i>RECURSOS E AÇÕES CONTRA O INSS<i>◆</i>DIREITO DA SAÚDE
+  <i>◆</i>AUXÍLIO-ACIDENTE<i>◆</i>BPC/LOAS<i>◆</i>APOSENTADORIA<i>◆</i>SALÁRIO-MATERNIDADE<i>◆</i>AUXÍLIO-DOENÇA<i>◆</i>PENSÃO POR MORTE<i>◆</i>APOSENTADORIA RURAL<i>◆</i>REVISÃO E PLANEJAMENTO<i>◆</i>RECURSOS E AÇÕES CONTRA O INSS<i>◆</i>TERAPIAS PELO PLANO OU SUS<i>◆</i>ALVARÁ PARA CRIANÇA NA INTERNET
+  <i>◆</i>AUXÍLIO-ACIDENTE<i>◆</i>BPC/LOAS<i>◆</i>APOSENTADORIA<i>◆</i>SALÁRIO-MATERNIDADE<i>◆</i>AUXÍLIO-DOENÇA<i>◆</i>PENSÃO POR MORTE<i>◆</i>APOSENTADORIA RURAL<i>◆</i>REVISÃO E PLANEJAMENTO<i>◆</i>RECURSOS E AÇÕES CONTRA O INSS<i>◆</i>TERAPIAS PELO PLANO OU SUS<i>◆</i>ALVARÁ PARA CRIANÇA NA INTERNET
 </div></div>
 
 <section id="sobre"><div class="wrap">
@@ -265,6 +270,17 @@ footer a{color:var(--graf)}
     <div class="stat r"><b>Nacional</b><span>atuação em todo o Brasil, com destaque para</span><div class="ufmini"><i class="pe">PE</i><i>SP</i><i>PA</i><i>SC</i><i>MG</i><i>RS</i><i>PR</i><i>PB</i></div></div>
   </div>
   </div></section>
+
+<section class="aux" id="saude-e-alvara"><div class="wrap">
+  <div class="head">
+    <div class="r"><div class="label">Além do INSS</div><h2>Terapias e <em>alvará digital.</em></h2></div>
+    <p class="r">Duas situações que a nossa equipe também atende, on-line e em todo o Brasil.</p>
+  </div>
+  <div class="lista duas">
+    <div class="item r" id="terapias"><span>SAÚDE</span><b>Terapias negadas, reduzidas ou na fila</b><p>Quando o laudo pede terapia e o plano de saúde ou o SUS não entrega, a equipe analisa a situação da criança e cuida do caso. Vale para autismo e outras deficiências.</p><p class="quem">Com a Dra. Thaynara Melo, OAB/PE 57.762</p><a class="btn wa" href="#" data-msg="Olá! Vim pelo Instagram e quero saber sobre as terapias do meu filho pelo plano ou pelo SUS."><svg><use href="#wa"/></svg>Falar sobre terapias</a></div>
+    <div class="item r" id="alvara"><span>CRIANÇA NA INTERNET</span><b>Seu filho aparece no seu perfil?</b><p>Quando a criança aparece com frequência e há ganho ou impulsionamento, a lei exige autorização do juiz. Em perfil aberto, recomendamos o alvará também por prevenção.</p><p class="quem">Recebeu aviso da plataforma? Fale logo com a equipe, porque pode haver prazo.</p><a class="btn wa" href="#" data-msg="Olá! Vim pelo Instagram e quero saber sobre o alvará para criança na internet."><svg><use href="#wa"/></svg>Falar sobre o alvará</a></div>
+  </div>
+</div></section>
 
 <section class="res" id="resultados"><div class="wrap">
   <div class="head">
@@ -337,6 +353,8 @@ footer a{color:var(--graf)}
   <a class="row wa r" href="#" data-msg="Olá! Vim pelo Instagram e quero saber sobre aposentadoria da pessoa com deficiência."><h3>Aposentadoria da pessoa com deficiência</h3><p>Regras mais vantajosas de idade e tempo de contribuição para quem tem deficiência.</p><span class="go">Falar agora <svg><use href="#wa"/></svg></span></a>
   <a class="row wa r" href="#" data-msg="Olá! Vim pelo Instagram e quero fazer uma revisão ou planejamento da minha aposentadoria."><h3>Revisão e planejamento</h3><p>Conferência do CNIS, correção de vínculos e cálculo da melhor data e regra para se aposentar.</p><span class="go">Falar agora <svg><use href="#wa"/></svg></span></a>
   <a class="row wa r" href="#" data-msg="Olá! Vim pelo Instagram. O INSS negou ou cortou meu benefício e quero saber o que fazer."><h3>Benefício negado ou cortado</h3><p>O INSS negou, cessou ou pediu documentos que você não entende? Existem caminhos: recurso, novo pedido ou Justiça.</p><span class="go">Falar agora <svg><use href="#wa"/></svg></span></a>
+  <a class="row wa r" href="#" data-msg="Olá! Vim pelo Instagram e quero saber sobre as terapias do meu filho pelo plano ou pelo SUS."><h3>Terapias pelo plano ou SUS</h3><p>Autismo e outras deficiências, com terapia negada, reduzida ou parada na fila.</p><span class="go">Falar agora <svg><use href="#wa"/></svg></span></a>
+  <a class="row wa r" href="#" data-msg="Olá! Vim pelo Instagram e quero saber sobre o alvará para criança na internet."><h3>Alvará para criança na internet</h3><p>Autorização do juiz para a criança que aparece em perfil no Instagram, TikTok ou YouTube.</p><span class="go">Falar agora <svg><use href="#wa"/></svg></span></a>
 </div></section>
 
 <section class="equipe" id="quem-somos"><div class="wrap">
